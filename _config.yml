@@ -1,0 +1,13 @@
+title: "PlayYan | Beyond the Hype"
+description: "Practical notes on OpenWrt, Wi-Fi/BLE debugging, embedded Linux bring-up, time sync, and Shenzhen prototyping, by Yan Xia."
+author: Yan Xia
+theme: minima
+url: "https://coolyan2012.github.io"
+baseurl: ""
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+minima:
+  social_links:
+    x: coolyan2012
+show_excerpts: true
