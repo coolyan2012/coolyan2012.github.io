@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Holding a Paper Cup Without Crushing It: Humanoid Hand Modules vs. How Small Teams Ship Hardware in 2027"
-date: 2026-12-28 17:00:00 +0800
+date: 2026-12-28 16:45:00 +0800
 tags: [robotics, humanoid, dexterous-hand, supply-chain, prototyping, jlcpcb, 3d-printing, shenzhen, hardware]
 description: "What a humanoid hand needs to pick up a paper cup without crushing it: leadscrews and joint transmission, tactile sensing, motors and rotors, and the sample-to-pilot loop suppliers get stuck in. Then the practical side for small teams in 2027: quick-turn PCBA, printed shells and jigs, off-the-shelf modules, spray finishing and 10–50 pilot units before steel molds."
 image: /assets/2026-12-28-humanoid-hand-modules-and-2027-prototyping/card1_en_optimus_3layers.png
